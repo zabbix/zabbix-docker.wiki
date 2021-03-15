@@ -8,3 +8,5 @@ As a kick start here are some great FREE Docker/Container resources (in no parti
 * Docker Tutorial for Beginners [FULL COURSE in 3 Hours] by TechWorld with Nana - https://youtu.be/3c-iBn73dDE
 * Katacoda Search: Docker - https://www.katacoda.com/learn?q=docker
 * Docker Curriculum - https://docker-curriculum.com
+* Docker's own 101 - https://www.docker.com/101-tutorial
+* Tutorialspoint - https://www.tutorialspoint.com/docker/index.htm
