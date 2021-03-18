@@ -16,3 +16,4 @@ Because there are so many possible configuration combinations there are also a l
 ```
 
 Every time a container is created it gets a new id/hostname unless you set the `hostname: zabbix-agent` or add `ZBX_HOSTNAME=zabbix-agent` to the env variables. Then you can create an Zabbix host with `zabbix-agent` as item.
+
