@@ -1,4 +1,4 @@
-We all know you want to immediately start playing with Zabbix, great! But if you're new to Zabbix AND Containers you might have a hard time and completely ruin your experience maybe even dropping Zabbix because you just cant get it up and running.
+We all know you want to immediately start playing with Zabbix, great! But if you're new to Zabbix AND Containers you might have a hard time and completely ruin your experience maybe even dropping Zabbix because you just can't get it up and running.
 
 So if you're new to containers as a whole start with a good Docker/Container tutorial first. It's not hard at all. It might set you back 1-2 hours but those will pay off easily not just for Zabbix but also for the rest of your containerized journey ... trust us :D
 
